@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#000000" />
+  <rect x="24" y="24" width="464" height="464" fill="none" stroke="#404040" stroke-width="12" />
+  <rect x="64" y="64" width="384" height="384" fill="#0a0a0a" stroke="#e5e5e5" stroke-width="8" />
+  <text x="256" y="240" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="bold" font-size="112" letter-spacing="8">SFS</text>
+  <rect x="136" y="276" width="240" height="8" fill="#525252" />
+  <text x="256" y="346" text-anchor="middle" fill="#a3a3a3" font-family="monospace" font-weight="bold" font-size="44" letter-spacing="4">::2.0::</text>
+</svg>
